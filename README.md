@@ -7,6 +7,8 @@ It also works with the HG8145X7, which serves its web interface over TLS. `statu
 `reserved`, `wifi`, `forwards` and `pages` are tested there; `reserve`, `unreserve`, `set` and
 `reboot` aren't yet.
 
+The write-up: [Scripting a Huawei fiber router through its web pages](https://0xmch.xyz/posts/hg8145-cli/).
+
 ```
 $ router
 router    HG8145V5, firmware V5R0xxxxxxxx, up 12d 4h
